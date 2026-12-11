@@ -141,3 +141,14 @@ footer{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;paddin
 .faq summary{font-weight:700;font-size:18px;cursor:pointer}
 .faq details p{color:var(--muted);margin:14px 0 0}
 @media(max-width:860px){.plan-grid{grid-template-columns:1fr}.plan-card.featured{transform:none}}
+
+/* Meta Verified yardım sayfası ilhamı: avantaj tablosu + bilgi kutusu */
+.benefits{padding:90px 0;max-width:920px;margin:0 auto}
+.note-box{display:flex;gap:18px;align-items:flex-start;border:1px solid var(--border);border-radius:18px;padding:22px 26px;margin-bottom:28px;background:var(--glass)}
+.note-box p{margin:0;color:var(--muted)}
+.note-icon{flex:0 0 auto;width:36px;height:36px;border-radius:10px;display:grid;place-items:center;background:rgba(255,255,255,.12);font-weight:800;font-style:italic;color:var(--teal)}
+.benefit-table{width:100%;border-collapse:collapse;background:#fff;color:#0a1230;border-radius:22px;overflow:hidden}
+.benefit-table th{background:#eef2f7;text-align:left;padding:18px 24px;font-size:15px;letter-spacing:.04em}
+.benefit-table td{padding:22px 24px;border-top:1px solid #e3e9f2;vertical-align:top}
+.benefit-table td:first-child{font-weight:800;width:28%}
+.benefit-table ul{margin:0;padding-left:20px;color:#47557a;display:grid;gap:8px}
