@@ -1,0 +1,11 @@
+# Talko Plus — bağımsız tanıtım sitesi (Render Static Site)
+services:
+  - type: web
+    name: talko-plus
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
